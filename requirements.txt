@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+seaborn
+networkx
+osmnx
+osmium
+geopandas
+scikit-learn
+pyarrow
+jupyter
